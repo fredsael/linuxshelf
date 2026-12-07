@@ -166,4 +166,8 @@ releases:
     date: "2026-07-05"
   - version: "0.12.5"
     date: "2026-08-23"
+  - version: "0.12.6"
+    date: "2026-10-09"
+  - version: "0.12.7"
+    date: "2026-12-01"
 stars: 102505
